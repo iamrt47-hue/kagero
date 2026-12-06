@@ -1,0 +1,2 @@
+[console_scripts]
+ninjutsu = ninjutsu.cli:main

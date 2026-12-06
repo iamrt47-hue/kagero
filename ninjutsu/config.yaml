@@ -1,0 +1,23 @@
+lab:
+  network: "10.10.0.0/24"
+  targets:
+    - name: "rocky-primary"
+      ip: "10.10.0.10"
+      type: "enterprise"
+      ports: [22, 80, 443, 3306, 6443]
+    - name: "dvwa"
+      ip: "10.10.0.10"
+      port: 8080
+      type: "web"
+    - name: "k8s-cluster"
+      ip: "10.10.0.10"
+      type: "kubernetes"
+      kubeconfig: "~/.kube/config"
+
+ranks:
+  current: "shimo"
+
+output:
+  kaomoji: true
+  color: true
+  verbose: false

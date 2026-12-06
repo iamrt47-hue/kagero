@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ninjutsu"
+version = "0.1.0"
+description = "Cyber Ninjutsu - a gamified pentest CLI / 忍術"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0",
+    "pyyaml>=6.0",
+    "click>=8.0",
+]
+
+[project.scripts]
+ninjutsu = "ninjutsu.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ninjutsu*"]   
+
