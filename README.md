@@ -11,7 +11,7 @@ A gamified offensive security CLI with rank progression, built as a personal lea
 
 6+ years federal infrastructure (US Department of Veterans Affairs, remote systems administration). Currently pursuing OSCP+ and CompTIA Pentest+ certifications. Building kagero as both a learning tool and a professional portfolio.
 
-## Features
+## Features / 機能
 
 - **Rank progression** (下忍 → 中忍 → 上忍 → 忍頭) mapped to real pentest phases
 - **Bilingual output** (EN/JP) with kaomoji status indicators
@@ -19,7 +19,7 @@ A gamified offensive security CLI with rank progression, built as a personal lea
 - **Engagement tracking** with persistent state
 - **Kaomoji report generator** — pentest reports styled as ninja scrolls
 
-## Architecture
+## Architecture / 構成
 
    kagero/
 ├── cli.py # Main entry (click-based)
@@ -33,7 +33,7 @@ A gamified offensive security CLI with rank progression, built as a personal lea
 ├── k8s.py # kube-hunter, misconfig audit, secret check
 └── report.py # Engagement report generator
 
-## Quick Start
+## Quick Start / クイックスタート
 
 ```bash
 python3 -m venv .venv
