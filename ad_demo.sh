@@ -46,7 +46,7 @@ title() {
   echo -e "  ${D}Domain: kagero.local · 8 users · 4 OUs${N}"
   echo -e "  ${D}Operator: 下忍 (Shimo) → 忍頭 (Shitō)${N}"
   echo ""
-  echo -e "  ${G}忍道を極めよ${N} ${D}(Master the way of the ninja)${N}  (◕‿◕)"
+  echo -e "  ${G}忍道を極めよ${N} ${D}(Master the way of the cyber ninja)${N}  (◕‿◕)"
   echo ""
   pause 3
 }
