@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kagero"
+version = "0.1.0"
+description = "Kagero (陽炎) - A gamified offensive security CLI"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0",
+    "pyyaml>=6.0",
+    "click>=8.0",
+]
+
+[project.scripts]
+kagero = "ninjutsu.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ninjutsu*"]   
