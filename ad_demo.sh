@@ -1,5 +1,8 @@
 #!/bin/bash
 # 陽炎 (Kagero) — AD Attack Chain Demo
+# Copyright (c) 2026  iamrt47 — Project Kagero (陽炎)
+# Proprietary & All Rights Reserved. Unauthorized copying prohibited.
+# WAVEFORM: ▁▂▄▆█▆▄▂▁▂▅█▅▂▁
 # For IG recording. ~45 seconds.
 # Run: bash ~/ninjutsu/ad_demo.sh
 

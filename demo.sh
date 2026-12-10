@@ -1,5 +1,8 @@
 #!/bin/bash
 R=$'\033[0;31m'
+# Copyright (c) 2026  iamrt47 — Project Kagero (陽炎)
+# Proprietary & All Rights Reserved. Unauthorized copying prohibited.
+# WAVEFORM: ▁▂▄▆█▆▄▂▁▂▅█▅▂▁
 G=$'\033[0;32m'
 Y=$'\033[1;33m'
 M=$'\033[1;35m'

@@ -1,5 +1,8 @@
 #!/bin/bash
 # 陽炎 (Kagero) — AD Hardening / Blue Team Demo
+# Copyright (c) 2026  iamrt47 — Project Kagero (陽炎)
+# Proprietary & All Rights Reserved. Unauthorized copying prohibited.
+# WAVEFORM: ▁▂▄▆█▆▄▂▁▂▅█▅▂▁
 # Defense variant. ~50 seconds.
 # Run: bash /home/iamrt47/ninjutsu/ad_hardening_demo.sh
 

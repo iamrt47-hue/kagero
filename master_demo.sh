@@ -1,11 +1,13 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026  iamrt47 — Project Kagero (陽炎)
+# Proprietary & All Rights Reserved. Unauthorized copying prohibited.
+# WAVEFORM: ▁▂▄▆█▆▄▂▁▂▅█▅▂▁   
 # ==============================================================================
-#  陽炎流 (KAGERO-RYŪ) OS v0.3.0 — MASTER DEMO
-#  Full showcase: Boot → Neural Sync → Scrolls → Red Team → Blue Team → Lineage
+#  KAGERO-RYU OS v0.3.1 — MASTER DEMO
+#  Full showcase: Boot -> Neural Sync -> Scrolls -> Red -> Blue -> Rank -> Master
 #  ~3 minutes. For IG Reels / YouTube.
 # ==============================================================================
 
-# --- 24-bit Palette ---
 STEEL='\033[38;2;68;98;124m'
 STEEL_DIM='\033[38;2;36;52;68m'
 STEEL_DARK='\033[38;2;20;32;44m'
@@ -30,7 +32,6 @@ NC='\033[0m'
 
 pause() { sleep "$1"; }
 
-# --- Glitch Transition ---
 glitch_transition() {
     local msg="$1"
     echo -e "\n  ${STEEL_DIM}  ─────────────────────────────────────────────────────────────────────────────────────────${NC}"
@@ -49,7 +50,6 @@ glitch_transition() {
     sleep 0.4
 }
 
-# --- Data Stream Divider ---
 data_stream() {
     local line=""
     for ((i=0; i<50; i++)); do
@@ -61,7 +61,6 @@ data_stream() {
     echo -e "  ${line}"
 }
 
-# --- Telemetry Bar ---
 telemetry_bar() {
     local label_en="$1" label_jp="$2" speed="$3"
     echo -e "  ${GLOW_HALO}◈ ${STARK}${label_en}${NC} ${STEEL}// 「${label_jp}」${NC}"
@@ -77,7 +76,6 @@ telemetry_bar() {
     echo -e " ${STEEL}┃${NC} ${TAG_OK} 完了 ${NC} ${TAG_GLOW} 100% LOCKED ${NC} (•̀ᴗ•́)و\n"
 }
 
-# --- Bracket Lock ---
 bracket_lock() {
     local label="$1"
     echo -e "  ${GLOW_PULSE}  ┌────────────────────────────────────────────────────────────────────────────┐${NC}"
@@ -86,7 +84,6 @@ bracket_lock() {
     sleep 0.3
 }
 
-# --- Type Command ---
 type_cmd() {
     local cmd="$1"
     echo -ne "\n  ${STEEL}◢─[${GLOW_CORE}ID: iamrt47${STEEL}]─[${GLOW_HALO}NODE: KALI-01${STEEL}]─[${STEEL_DIM}0x7FFE8A${STEEL}] (⌐■_■)${NC}\n  ${STEEL}◥─▶ ${STARK}"
@@ -98,7 +95,6 @@ type_cmd() {
     sleep 0.2
 }
 
-# --- Radar Sweep ---
 radar_sweep() {
     local frames=8
     for ((f=0; f<frames; f++)); do
@@ -126,125 +122,94 @@ radar_sweep() {
     echo -ne "\r  "
 }
 
-# --- ENHANCED NEURAL SYNC SEQUENCE ---
 neural_sync_full() {
     echo ""
     echo -e "  ${STEEL_DIM}  ┌─────────────────────────────────────────────────────────────────────────────────────────────────────────────┐"
     echo -e "  ${STEEL_DIM}  │${NC}"
-
-    # Stage 1: Synapse Link
     echo -e "  ${STEEL_DIM}  │${NC}  ${GLOW_HALO}  [STAGE 1/4]${NC} ${STARK}SYNAPSE LINK 神経接続${NC} ${STEEL_DIM}───────────────────────────────────────────────────────────────┐${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
-    for ((i=1; i<=40; i++)); do
-        if [ $i -le 40 ]; then echo -ne "${STEEL_DIM}▱${NC}"; fi
-        sleep 0.015
-    done
+    for ((i=1; i<=40; i++)); do echo -ne "${STEEL_DIM}▱${NC}"; sleep 0.015; done
     echo -e " ${STEEL_DIM}│${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 12 ]; then echo -ne "${STEEL}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 12 ]; then echo -ne "${STEEL}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.02
     done
     echo -e " ${STEEL_DIM}│${NC} ${STEEL_DIM}  [30%]${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 24 ]; then echo -ne "${GLOW_HALO}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 24 ]; then echo -ne "${GLOW_HALO}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.015
     done
     echo -e " ${STEEL_DIM}│${NC} ${EMERALD}  [60%] SYNAPSE LOCKED${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
-    for ((i=1; i<=40; i++)); do
-        echo -ne "${GLOW_HALO}▰${NC}"
-        sleep 0.01
-    done
+    for ((i=1; i<=40; i++)); do echo -ne "${GLOW_HALO}▰${NC}"; sleep 0.01; done
     echo -e " ${STEEL_DIM}│${NC} ${EMERALD}  [100%] ✓${NC}"
     echo -e "  ${STEEL_DIM}  │${NC}"
     sleep 0.3
 
-    # Stage 2: Cognitive Mapping
     echo -e "  ${STEEL_DIM}  │${NC}  ${GLOW_HALO}  [STAGE 2/4]${NC} ${STARK}COGNITIVE MAPPING 認知マッピング${NC} ${STEEL_DIM}─────────────────────────────────────────────────────┐${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 16 ]; then echo -ne "${STEEL}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 16 ]; then echo -ne "${STEEL}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.018
     done
     echo -e " ${STEEL_DIM}│${NC} ${STEEL_DIM}  [40%]${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 28 ]; then echo -ne "${GLOW_HALO}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 28 ]; then echo -ne "${GLOW_HALO}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.015
     done
     echo -e " ${STEEL_DIM}│${NC} ${STEEL_DIM}  [70%]${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
-    for ((i=1; i<=40; i++)); do
-        echo -ne "${GLOW_CORE}▰${NC}"
-        sleep 0.01
-    done
+    for ((i=1; i<=40; i++)); do echo -ne "${GLOW_CORE}▰${NC}"; sleep 0.01; done
     echo -e " ${STEEL_DIM}│${NC} ${EMERALD}  [100%] ✓ MAP COMPLETE${NC}"
     echo -e "  ${STEEL_DIM}  │${NC}"
     sleep 0.3
 
-    # Stage 3: Pattern Recognition
     echo -e "  ${STEEL_DIM}  │${NC}  ${GLOW_HALO}  [STAGE 3/4]${NC} ${STARK}PATTERN RECOGNITION パターン認識${NC} ${STEEL_DIM}─────────────────────────────────────────────────────┐${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 20 ]; then echo -ne "${GLOW_HALO}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 20 ]; then echo -ne "${GLOW_HALO}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.015
     done
     echo -e " ${STEEL_DIM}│${NC} ${STEEL_DIM}  [50%]${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 32 ]; then echo -ne "${GLOW_CORE}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 32 ]; then echo -ne "${GLOW_CORE}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.012
     done
     echo -e " ${STEEL_DIM}│${NC} ${STEEL_DIM}  [80%]${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
-    for ((i=1; i<=40; i++)); do
-        echo -ne "${GLOW_PULSE}▰${NC}"
-        sleep 0.008
-    done
+    for ((i=1; i<=40; i++)); do echo -ne "${GLOW_PULSE}▰${NC}"; sleep 0.008; done
     echo -e " ${STEEL_DIM}│${NC} ${EMERALD}  [100%] ✓ PATTERNS LOCKED${NC}"
     echo -e "  ${STEEL_DIM}  │${NC}"
     sleep 0.3
 
-    # Stage 4: Full Neural Sync
     echo -e "  ${STEEL_DIM}  │${NC}  ${GLOW_HALO}  [STAGE 4/4]${NC} ${STARK}FULL NEURAL SYNC 完全神経同期${NC} ${STEEL_DIM}─────────────────────────────────────────────────────────┐${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 10 ]; then echo -ne "${GLOW_HALO}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 10 ]; then echo -ne "${GLOW_HALO}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.02
     done
     echo -e " ${STEEL_DIM}│${NC} ${STEEL_DIM}  [25%]${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 20 ]; then echo -ne "${GLOW_CORE}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 20 ]; then echo -ne "${GLOW_CORE}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.018
     done
     echo -e " ${STEEL_DIM}│${NC} ${STEEL_DIM}  [50%]${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
     for ((i=1; i<=40; i++)); do
-        if [ $i -le 30 ]; then echo -ne "${GLOW_PULSE}▰${NC}"
-        else echo -ne "${STEEL_DIM}▱${NC}"; fi
+        if [ $i -le 30 ]; then echo -ne "${GLOW_PULSE}▰${NC}"; else echo -ne "${STEEL_DIM}▱${NC}"; fi
         sleep 0.015
     done
     echo -e " ${STEEL_DIM}│${NC} ${STEEL_DIM}  [75%]${NC}"
     echo -ne "  ${STEEL_DIM}  │${NC}  ${STEEL_DIM}  │${NC} "
-    for ((i=1; i<=40; i++)); do
-        echo -ne "${GLOW_PULSE}▰${NC}"
-        sleep 0.01
-    done
+    for ((i=1; i<=40; i++)); do echo -ne "${GLOW_PULSE}▰${NC}"; sleep 0.01; done
     echo -e " ${STEEL_DIM}│${NC}"
     echo -e "  ${STEEL_DIM}  │${NC}"
 
-    # Final confirmation with hanko
     echo -e "  ${STEEL_DIM}  │${NC}"
     echo -e "  ${STEEL_DIM}  │${NC}  ${GLOW_PULSE}  ╔═══════════════════════════════════════════════════════════════════════════════════════════╗${NC}"
     echo -e "  ${STEEL_DIM}  │${NC}  ${GLOW_PULSE}  ║${NC}  ${STARK}  ◈ NEURAL SYNC COMPLETE 神経同期完了${NC}  ${GLOW_PULSE}${EMERALD}100%${NC}  ${HANKO_RED}【 同期 】${NC}  ${GLOW_PULSE}║${NC}"
@@ -257,7 +222,7 @@ neural_sync_full() {
 }
 
 # ==============================================================================
-#  BOOT SEQUENCE
+#  BOOT
 # ==============================================================================
 clear
 echo -e "${STEEL_DARK}  ┌─────────────────────────────────────────────────────────────────────────────────────────────────────────────┐"
@@ -268,7 +233,6 @@ sleep 0.3
 echo -e "\n  ${STEEL_DIM}[SYS.BOOT // 0x0001A4] INITIALIZING KAGERO NEURAL INTERFACE...${NC}"
 sleep 0.3
 
-# Title Card
 echo -e "${STEEL}"
 echo "  ◢──────────────────────────────────────────────────────────────────────────────────────────────────────◣"
 echo -e "  ┃  ${TAG_GLOW} ◈ 陽炎流 KAGERO-RYŪ // 忍法諜報局 ${NC}${STEEL}                       ${HANKO_RED} 極秘 // OMEGA ${NC}${STEEL}     ┃"
@@ -290,7 +254,7 @@ echo -e "${NC}"
 sleep 1.0
 
 # ==============================================================================
-#  NEURAL SYNC (ENHANCED — 4 STAGES)
+#  NEURAL SYNC
 # ==============================================================================
 glitch_transition "NEURAL INTERFACE // 神経インターフェース 起動"
 echo -ne "  ${STEEL_DIM}  [RADAR] 電磁波スキャン中...${NC}        "
@@ -299,14 +263,13 @@ echo ""
 neural_sync_full
 
 # ==============================================================================
-#  SECTOR 01: SCROLLS // 巻物展開
+#  SECTOR 01: SCROLLS
 # ==============================================================================
 glitch_transition "SECTOR 01 // 巻物展開 (SCROLL ARCHIVE)"
 type_cmd "kagero scroll list --all --verify-integrity"
 telemetry_bar "UNROLLING 5 SCROLLS FROM QUANTUM ARCHIVE" "量子アーカイブから5巻の巻物を展開中" 0.012
 pause 0.3
 
-# Scroll 01
 bracket_lock "巻01 ── 影 KAGE ── SHADOW PROTOCOL (◕‿◕)"
 echo -e "${STEEL}  ┃  ${GLOW_HALO}SKILLS:${NC} ${EMERALD}Kerberoast ✓${NC} ${STEEL}│${NC} ${EMERALD}DCSync ✓${NC} ${STEEL}│${NC} ${EMERALD}PtH ✓${NC} ${STEEL}│${NC} ${AMBER}Stealth Kerb ⬜${NC}  ┃"
 echo -e "  ┃  ${GLOW_HALO}PRINCIPLE:${NC} ${GLOW_CORE}「光を消すのではない。光が届かない場所に立つのだ。」${NC} ${STEEL}        ┃"
@@ -315,7 +278,6 @@ echo "  ┣━━━━━━━━━━━━━━━━━━━━━━━
 data_stream
 pause 1.5
 
-# Scroll 02
 bracket_lock "巻02 ── 忍足 SHINOBI-ASHI ── LATERAL PROTOCOL (⌐■_■)"
 echo -e "${STEEL}  ┃  ${GLOW_HALO}SKILLS:${NC} ${EMERALD}SMB Lateral ✓${NC} ${STEEL}│${NC} ${AMBER}WinRM ⬜${NC} ${STEEL}│${NC} ${AMBER}Delegation ⬜${NC} ${STEEL}│${NC} ${AMBER}AS-REP ⬜${NC}  ┃"
 echo -e "  ┃  ${GLOW_HALO}PRINCIPLE:${NC} ${GLOW_CORE}「忍足は速さではない。音の不在である。」${NC} ${STEEL}                          ┃"
@@ -324,7 +286,6 @@ echo "  ┣━━━━━━━━━━━━━━━━━━━━━━━
 data_stream
 pause 1.5
 
-# Scroll 03
 bracket_lock "巻03 ── 変身 HENSHO ── DISGUISE PROTOCOL (╹◡╹)♡"
 echo -e "${STEEL}  ┃  ${GLOW_HALO}SKILLS:${NC} ${AMBER}LOLBin ⬜${NC} ${STEEL}│${NC} ${AMBER}PS Obfuscation ⬜${NC} ${STEEL}│${NC} ${AMBER}GPO Disguise ⬜${NC} ${STEEL}│${NC} ${AMBER}USB Ducky ⬜${NC}  ┃"
 echo -e "  ┃  ${GLOW_HALO}PRINCIPLE:${NC} ${GLOW_CORE}「見えないのではない。ただ、想定内である。」${NC} ${STEEL}                    ┃"
@@ -333,7 +294,6 @@ echo "  ┣━━━━━━━━━━━━━━━━━━━━━━━
 data_stream
 pause 1.5
 
-# Scroll 04
 bracket_lock "巻04 ── 毒 DOKU ── PERSISTENCE PROTOCOL (・ω・)ノ"
 echo -e "${STEEL}  ┃  ${GLOW_HALO}SKILLS:${NC} ${AMBER}Golden Ticket ⬜${NC} ${STEEL}│${NC} ${AMBER}KRBTGT Rotation ⬜${NC} ${STEEL}│${NC} ${AMBER}DNS Tunnel ⬜${NC} ${STEEL}│${NC} ${VIOLET}AI Agent C2 ⬜${NC}  ┃"
 echo -e "  ┃  ${GLOW_HALO}PRINCIPLE:${NC} ${GLOW_CORE}「毒は殺さない。待つのだ。」${NC} ${STEEL}                                  ┃"
@@ -342,8 +302,7 @@ echo "  ┣━━━━━━━━━━━━━━━━━━━━━━━
 data_stream
 pause 1.5
 
-# Scroll 05
-bracket_lock "巻05 ── 月 TSUKI ── PATIENCE PROTOCOL (´｡•ᵕ•｡`)"
+bracket_lock "巻05 ── 月 TSUKI ── PATIENCE PROTOCOL (´｡•ᵕ•｡\`)"
 echo -e "${STEEL}  ┃  ${GLOW_HALO}SKILLS:${NC} ${AMBER}AS-REP Roast ⬜${NC} ${STEEL}│${NC} ${AMBER}BloodHound ⬜${NC} ${STEEL}│${NC} ${AMBER}EDR Evasion ⬜${NC} ${STEEL}│${NC} ${AMBER}Task Harvest ⬜${NC}  ┃"
 echo -e "  ┃  ${GLOW_HALO}PRINCIPLE:${NC} ${GLOW_CORE}「月は追わない。ただ昇るのだ。」${NC} ${STEEL}                              ┃"
 echo -e "  ┃  ${GLOW_HALO}EN:${NC} ${STARK}The moon doesn't chase. It simply rises.${NC} ${STEEL}                               ┃"
@@ -352,13 +311,12 @@ data_stream
 pause 1.5
 
 # ==============================================================================
-#  SECTOR 02: RED TEAM // 攻撃実行
+#  SECTOR 02: RED TEAM
 # ==============================================================================
 glitch_transition "SECTOR 02 // 攻撃実行 (RED TEAM: AD ATTACK CHAIN)"
 type_cmd "kagero mission ad-chain --target kagero.local --operator shimo-01"
 telemetry_bar "EXECUTING AD ATTACK CHAIN // 4 PHASES" "AD攻撃チェーン実行中 // 4フェーズ" 0.01
 
-# Phase 1
 echo -e "\n  ${TAG_GLOW} PHASE 01 ${NC} ${GLOW_PULSE}偵察 RECON${NC} ${STEEL}───────────────────────────────────────────────${NC}"
 echo -e "  ${STEEL}  ┃  ${GLOW_HALO}> impacket-GetUserSPNs kagero.local/guest-01 -request${NC}"
 echo -e "  ${STEEL}  ┃  ${GLOW_HALO}> impacket-lookupsid kagero.local/guest-01@192.168.1.104${NC}"
@@ -369,7 +327,6 @@ echo -e "  ${STEEL}  ┃  ${GLOW_CORE}⚡ Target locked: svc-sql (上忍 tier)${
 data_stream
 pause 1.0
 
-# Phase 2
 echo -e "\n  ${TAG_GLOW} PHASE 02 ${NC} ${GLOW_PULSE}Kerberoast 下忍→上忍${NC} ${STEEL}──────────────────────────────────────${NC}"
 echo -e "  ${STEEL}  ┃  ${GLOW_HALO}> impacket-GetUserSPNs ... -request${NC}"
 echo -e "  ${STEEL}  ┃  ${GLOW_HALO}> KDC issued TGS for svc-sql (etype 23)${NC}"
@@ -381,7 +338,6 @@ echo -e "  ${STEEL}  ┃  ${MAGENTA}⬆ RANK UP: 下忍 → 上忍${NC}  (╹◡
 data_stream
 pause 1.0
 
-# Phase 3
 echo -e "\n  ${TAG_GLOW} PHASE 03 ${NC} ${GLOW_PULSE}DCSync 上忍→忍頭${NC} ${STEEL}────────────────────────────────────────────${NC}"
 echo -e "  ${STEEL}  ┃  ${GLOW_HALO}> impacket-secretsdump kagero.local/shogun@192.168.1.104${NC}"
 echo -e "  ${STEEL}  ┃  ${GLOW_HALO}> Using DRSUAPI (MS-DRSR) — DC thinks we're another DC${NC}"
@@ -394,7 +350,6 @@ echo -e "  ${STEEL}  ┃  ${MAGENTA}⬆ RANK UP: 上忍 → 忍頭${NC}  (⌐■
 data_stream
 pause 1.0
 
-# Phase 4
 echo -e "\n  ${TAG_GLOW} PHASE 04 ${NC} ${GLOW_PULSE}Pass-the-Hash 忍頭→DC${NC} ${STEEL}────────────────────────────────────────${NC}"
 echo -e "  ${STEEL}  ┃  ${GLOW_HALO}> impacket-psexec kagero.local/shogun@192.168.1.104 whoami${NC}"
 echo -e "  ${STEEL}  ┃  ${GLOW_HALO}> Connecting to ADMIN\$ share... Creating service... Executing...${NC}"
@@ -406,7 +361,7 @@ data_stream
 pause 1.5
 
 # ==============================================================================
-#  SECTOR 03: BLUE TEAM // 本丸防衛
+#  SECTOR 03: BLUE TEAM
 # ==============================================================================
 glitch_transition "SECTOR 03 // 本丸防衛 (BLUE TEAM: AD HARDENING)"
 type_cmd "kagero blue-team detect --domain kagero.local --siem kagero-ad-rules"
@@ -459,7 +414,7 @@ data_stream
 pause 1.5
 
 # ==============================================================================
-#  SECTOR 04: RANK & LINEAGE // 階級・継承
+#  SECTOR 04: RANK & LINEAGE
 # ==============================================================================
 glitch_transition "SECTOR 04 // 階級・継承 (RANK & LINEAGE)"
 type_cmd "kagero rank --full --inheritance-check"
@@ -487,7 +442,7 @@ data_stream
 pause 1.5
 
 # ==============================================================================
-#  SECTOR 05: MASTER RANKING // 達人格付け
+#  SECTOR 05: MASTER RANKING
 # ==============================================================================
 glitch_transition "SECTOR 05 // 達人格付け (MASTER RANKING & GLOBAL POSITION)"
 type_cmd "kagero master rank --global --certs --playbook-index"
@@ -516,7 +471,6 @@ echo -e "${NC}"
 data_stream
 pause 1.5
 
-# --- Cert Matrix ---
 glitch_transition "CERT MATRIX // 認証マトリクス"
 pause 0.3
 
@@ -535,7 +489,6 @@ echo -e "${NC}"
 data_stream
 pause 1.5
 
-# --- Playbook Index ---
 glitch_transition "PLAYBOOK INDEX // 武芸索引"
 pause 0.3
 
@@ -558,35 +511,30 @@ echo -e "  ┃  ${CYAN}  └ LLMjacking${NC} ${STEEL}          │${NC} ${STARK}
 echo -e "  ┃  ${CYAN}  └ Container Escape${NC} ${STEEL}    │${NC} ${STARK}K8s SA token + etcd access${NC} ${STEEL}   │${NC} ${CYAN}⬜ PENDING${NC} ${STEEL}│${NC} ${STEEL_DIM}PLAYBOOK.md (TBD)${NC} ${STEEL}              ┃"
 echo "  ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫"
 echo -e "  ┃  ${MAGENTA}IoT/Protocol Exploit${NC} ${STEEL}    │${NC} ${STARK}Wireshark + custom protocol fuzz${NC} ${STEEL}│${NC} ${MAGENTA}⬜ PENDING${NC} ${STEEL}│${NC} ${STEEL_DIM}~/projects/iot-protocol-exploit/${NC} ${STEEL} ┃"
-echo -e "  ┃  ${MAGENTA}  └ BLE/RFID${NC} ${STEEL}            │${NC} ${STARK}Flipper Zero + Proxmark3${NC} ${STEEL}     │${NC} ${MAGENTA}⬜ PENDING${NC} ${STEEL}│${NC} ${STEEL_DIM}PLAYBOOK.md (TBD)${NC} ${STEEL}              ┃"
-echo "  ◥──────────────────────────────────────────────────────────────────────────────────────────────────────◤"
-echo -e "${NC}"
-data_stream
-pause 1.5
+echo -e "  ┃  ${MAGENTA}  └ BLE/RFID${NC} ${STEEL}            │${NC} |"
 
-# --- Scroll Access ---
-glitch_transition "SCROLL ACCESS // 巻物アクセス"
-pause 0.3
+# ======================|========================================================
+#  SHUTDOWN
+# ==============================================================================
+glitch_transition "SYSTEM STANDBY // 待機モード"
 
-bracket_lock "SCROLL ACCESS // 巻物アクセス (KNOWLEDGE BASE INDEX)"
+echo -e "\n  ${STEEL_DARK}  ┌─────────────────────────────────────────────────────────────────────────────────────────────────────────────┐"
+echo -e "  ${STEEL_DARK}  │${NC}"
+echo -e "  ${STEEL_DARK}  │${NC}  ${GLOW_HALO}  忍道を極めよ${NC} ${STEEL_DIM}(Master the way of the cyber ninja)${NC}                    ${HANKO_RED}【 陽炎 】${NC}  ${STEEL_DARK}│${NC}"
+echo -e "  ${STEEL_DARK}  │${NC}  ${GLOW_HALO}  本丸を守れ${NC}   ${STEEL_DIM}(Defend the HQ)${NC}                                    ${CYAN}【 余白 】${NC}  ${STEEL_DARK}│${NC}"
+echo -e "  ${STEEL_DARK}  │${NC}"
+echo -e "  ${STEEL_DARK}  │${NC}  ${STEEL_DIM}  陽炎流 KAGERO-RYU v0.3.1 -- iamrt47 -- 令和8年12月9日 -- 電脳忍者OS${NC}  (◕‿◕)ﾉ  ${STEEL_DARK}│${NC}"
+echo -e "  ${STEEL_DARK}  │${NC}  ${STEEL_DIM}  WAVEFORM: ▁▂▄▆█▆▄▂▁▂▅█▅▂▁  │  (c) 2026 iamrt47 -- All Rights Reserved${NC}  ${STEEL_DARK}│${NC}"
+echo -e "  ${STEEL_DARK}  │${NC}"
+echo -e "  ${STEEL_DARK}  └─────────────────────────────────────────────────────────────────────────────────────────────────────────────┘${NC}"
+echo ""
+sleep 2
+echo -e "  ${STEEL_DIM}  [SYS.STANDBY] Neural link maintained. Awaiting next directive...${NC}"
+echo -e "  ${STEEL_DIM}  [SYS.STANDBY] 神経リンク維持中。次の指令を待機...${NC}  (◕‿◕)zzz${NC}"
+echo ""
+read -n 1
+clear   
 
-echo -e "${STEEL}"
-echo -e "  ┃  ${GLOW_HALO}巻 / SCROLL${NC} ${STEEL}│${NC} ${GLOW_HALO}テーマ / THEME${NC} ${STEEL}│${NC} ${GLOW_HALO}スキル数${NC} ${STEEL}│${NC} ${GLOW_HALO}コマンド / ACCESS${NC} ${STEEL}┃"
-echo "  ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫"
-echo -e "  ┃  ${CYAN}01_影 KAGE${NC} ${STEEL}   │${NC} ${STARK}Stealth / 隠密${NC} ${STEEL}        │${NC} ${EMERALD}3 done${NC} ${STEEL}│${NC} ${STARK}kagero scroll show 01${NC} ${STEEL}┃"
-echo -e "  ┃  ${AMBER}02_忍足 ASHI${NC} ${STEEL}  │${NC} ${STARK}Lateral / 横移動${NC} ${STEEL}      │${NC} ${EMERALD}1 done${NC} ${STEEL}│${NC} ${STARK}kagero scroll show 02${NC} ${STEEL}┃"
-echo -e "  ┃  ${MAGENTA}03_変身 HENSHO${NC} ${STEEL}│${NC} ${STARK}Disguise / 変装${NC} ${STEEL}       │${NC} ${STEEL_DIM}0 done${NC} ${STEEL}│${NC} ${STARK}kagero scroll show 03${NC} ${STEEL}┃"
-echo -e "  ┃  ${CRIMSON}04_毒 DOKU${NC} ${STEEL}    │${NC} ${STARK}Persistence / 永続化${NC} ${STEEL}  │${NC} ${STEEL_DIM}0 done${NC} ${STEEL}│${NC} ${STARK}kagero scroll show 04${NC} ${STEEL}┃"
-echo -e "  ┃  ${VIOLET}05_月 TSUKI${NC} ${STEEL}   │${NC} ${STARK}Patience / 忍耐${NC} ${STEEL}       │${NC} ${STEEL_DIM}0 done${NC} ${STEEL}│${NC} ${STARK}kagero scroll show 05${NC} ${STEEL}┃"
-echo "  ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫"
-echo -e "  ┃  ${GLOW_HALO}継承 / INHERIT${NC} ${STEEL}│${NC} ${STARK}Lineage / 継承.md${NC} ${STEEL}     │${NC} ${AMBER}DRAFT${NC} ${STEEL} │${NC} ${STARK}kagero scroll inherit${NC} ${STEEL}┃"
-echo -e "  ┃  ${GLOW_HALO}PLAYBOOK${NC} ${STEEL}      │${NC} ${STARK}Command Ref / 武芸索引${NC} ${STEEL} │${NC} ${EMERALD}ACTIVE${NC} ${STEEL}│${NC} ${STARK}kagero playbook list${NC} ${STEEL} ┃"
-echo "  ◥──────────────────────────────────────────────────────────────────────────────────────────────────────◤"
-echo -e "${NC}"
-data_stream
-pause 2.0
-
-echo ""   
 # ==============================================================================
 #  SHUTDOWN
 # ==============================================================================
@@ -597,7 +545,8 @@ echo -e "  ${STEEL_DARK}  │${NC}"
 echo -e "  ${STEEL_DARK}  │${NC}  ${GLOW_HALO}  忍道を極めよ${NC} ${STEEL_DIM}(Master the way of the cyber ninja)${NC}                    ${HANKO_RED}【 陽炎 】${NC}  ${STEEL_DARK}│${NC}"
 echo -e "  ${STEEL_DARK}  │${NC}  ${GLOW_HALO}  本丸を守れ${NC}   ${STEEL_DIM}(Defend the HQ)${NC}                                    ${CYAN}【 余白 】${NC}  ${STEEL_DARK}│${NC}"
 echo -e "  ${STEEL_DARK}  │${NC}"
-echo -e "  ${STEEL_DARK}  │${NC}  ${STEEL_DIM}  陽炎流 KAGERO-RYŪ v0.3.0 ── iamrt47 ── 令和8年12月9日 ── 電脳忍者OS${NC}  (◕‿◕)ﾉ  ${STEEL_DARK}│${NC}"
+echo -e "  ${STEEL_DARK}  │${NC}  ${STEEL_DIM}  KAGERO-RYU v0.3.1 -- iamrt47 -- 2026.12.09 -- Cyber Ninja OS${NC}  (◕‿◕)ﾉ  ${STEEL_DARK}│${NC}"
+echo -e "  ${STEEL_DARK}  │${NC}  ${STEEL_DIM}  WAVEFORM: ▁▂▄▆█▆▄▂▁▂▅█▅▂▁  │  (c) 2026 iamrt47 -- All Rights Reserved${NC}  ${STEEL_DARK}│${NC}"
 echo -e "  ${STEEL_DARK}  │${NC}"
 echo -e "  ${STEEL_DARK}  └─────────────────────────────────────────────────────────────────────────────────────────────────────────────┘${NC}"
 echo ""
@@ -606,4 +555,4 @@ echo -e "  ${STEEL_DIM}  [SYS.STANDBY] Neural link maintained. Awaiting next dir
 echo -e "  ${STEEL_DIM}  [SYS.STANDBY] 神経リンク維持中。次の指令を待機...${NC}  (◕‿◕)zzz${NC}"
 echo ""
 read -n 1
-clear   
+clear
